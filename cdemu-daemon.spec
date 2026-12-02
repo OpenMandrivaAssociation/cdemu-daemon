@@ -4,7 +4,7 @@ Version:	3.3.1
 Release:	1
 Group:		Emulators
 License:	GPLv2+
-Url:		https://cdemu.sourceforge.net/
+Url:		https://cdemu.sourceforge.io/
 Source0:	https://downloads.sourceforge.net/cdemu/%{name}-%{version}.tar.xz
 Source1:	50-cdemud.rules
 
